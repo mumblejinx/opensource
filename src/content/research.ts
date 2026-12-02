@@ -7,7 +7,7 @@ export const RESEARCH: ContentEntry[] = [
     id: 'open-standard',
     title: 'The Open Standard',
     description:
-      'A school of art. A method anyone can run — not a look anyone should copy. A fixed seven-step operation with open slots you fill with your own material: layer inherited sources past the point of recognition until something unattributable surfaces, dilate on it, then feed it back in as new material. The loop is the claim.',
+      'An open method. A method anyone can run — not a look anyone should copy. A fixed seven-step operation with open slots you fill with your own material: layer inherited sources past the point of recognition until something unattributable surfaces, dilate on it, then feed it back in as new material. The loop is the claim.',
     descriptionJp:
       '誰でも走らせられる方法 — 誰も真似すべきでない「見た目」ではなく。固定された七つの操作と、あなた自身の素材で埋める開かれたスロットからなる。',
     image: `${BASE}research/open-standard/cover.jpg`,
